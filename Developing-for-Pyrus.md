@@ -9,6 +9,12 @@ Clone the following:
 * https://github.com/pear2/PEAR2_Pyrus
 * https://github.com/pear2/PEAR2_Pyrus_Developer/
 
+Create a local checkout with each of them, e.g.:
+
+    workspaces
+      \-PEAR_Pyrus
+      \-PEAR_Pyrus_Developer
+
 ## Sample autoloader
 
 After you checked out `PEAR2_Pyrus`:
