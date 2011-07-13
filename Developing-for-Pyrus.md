@@ -6,22 +6,22 @@ Help to improve pyrus and be able to run pyrus from a git checkout (`PEAR2_Pyrus
 
 Clone the following:
 
-* https://github.com/pear2/PEAR2_Pyrus
-* https://github.com/pear2/PEAR2_Pyrus_Developer/
+* https://github.com/pyrus/Pyrus
+* https://github.com/pyrus/Pyrus_Developer/
 
 Create a local checkout with each of them, e.g.:
 
     workspaces
-      \-PEAR_Pyrus
-      \-PEAR_Pyrus_Developer
+      \-Pyrus
+      \-Pyrus_Developer
 
 ## Sample autoloader
 
-After you checked out `PEAR2_Pyrus`:
+After you checked out `Pyrus`:
 
-* `cd PEAR2_Pyrus`
+* `cd Pyrus`
 * create `autoload.php` in the _root_
-* make sure to adjust the paths to `PEAR2_Pyrus_Developer`
+* make sure to adjust the paths to `Pyrus_Developer`
 
 ### Content of `autoload.php`
 
@@ -38,7 +38,7 @@ After you checked out `PEAR2_Pyrus`:
     PEAR2\Autoload::initialize(__DIR__ . '/src');
 
     // Setup the Pyrus_Developer checkout
-    PEAR2\Autoload::initialize(__DIR__ . '/../PEAR2_Pyrus_Developer/src');
+    PEAR2\Autoload::initialize(__DIR__ . '/../Pyrus_Developer/src');
 
     // Fall back to the local vendor dir
     PEAR2\Autoload::initialize(__DIR__ . '/vendor/php');
