@@ -1,6 +1,6 @@
 ## Objective
 
-Help to improve pyrus and be able to run pyrus from a git checkout (`PEAR2_Pyrus/scripts/pyrus`).
+Help to improve pyrus and be able to run pyrus from a git checkout (`Pyrus/scripts/pyrus`).
 
 ## Repositories needed
 
@@ -56,4 +56,8 @@ For working on Pyrus_Developer for example:
 
 ## Change codez!
 
-This is all, now you can run pyrus from your checkout.
+Now you can run pyrus from your checkout by executing `php scripts/pyrus`
+
+For convenience, you can symlink `/usr/bin/pyrus`:
+
+    ln -s /Users/bbieber/workspace/Pyrus/scripts/pyrus /usr/bin/pyrus
