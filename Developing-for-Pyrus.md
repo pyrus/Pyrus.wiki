@@ -45,13 +45,14 @@ After you checked out `Pyrus`:
 
 ## Plugin Development
 
-If you're developing a plugin for pyrus with custom commands, you can add file
-that includes these commands as data/local-developer-commands.xml.
+If you're developing a plugin for pyrus with custom commands, you can add a file
+that includes these commands as `data/local-developer-commands.xml`.
 
 You can symlink this file to your local plugin's `commands.xml` file.
 
 For working on Pyrus_Developer for example:
-`ln -s Pyrus/data/local-developer-commands.xml Pyrus_Developer/customcommand/commands.xml`
+
+    ln -s Pyrus/data/local-developer-commands.xml Pyrus_Developer/customcommand/commands.xml
 
 ## Change codez!
 
