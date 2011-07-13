@@ -43,6 +43,16 @@ After you checked out `Pyrus`:
     // Fall back to the local vendor dir
     PEAR2\Autoload::initialize(__DIR__ . '/vendor/php');
 
+## Plugin Development
+
+If you're developing a plugin for pyrus with custom commands, you can add file
+that includes these commands as data/local-developer-commands.xml.
+
+You can symlink this file to your local plugin's `commands.xml` file.
+
+For working on Pyrus_Developer for example:
+`ln -s Pyrus/data/local-developer-commands.xml Pyrus_Developer/customcommand/commands.xml`
+
 ## Change codez!
 
 This is all, now you can run pyrus from your checkout.
