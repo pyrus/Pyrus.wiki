@@ -52,7 +52,7 @@ You can symlink this file to your local plugin's `commands.xml` file.
 
 For working on Pyrus_Developer for example:
 
-    ln -s Pyrus/data/local-developer-commands.xml Pyrus_Developer/customcommand/commands.xml
+    ln -s ~/workspace/Pyrus_Developer/customcommand/commands.xml ~/workspace/Pyrus/data/local-developer-commands.xml
 
 ## Change codez!
 
