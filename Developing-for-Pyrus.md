@@ -8,12 +8,14 @@ Clone the following:
 
 * https://github.com/pyrus/Pyrus
 * https://github.com/pyrus/Pyrus_Developer/
+* https://github.com/pear2/Autoload
 
 Create a local checkout with each of them, e.g.:
 
     workspaces
       \-Pyrus
       \-Pyrus_Developer
+      \-Autoload
 
 ## Sample autoloader
 
@@ -32,7 +34,7 @@ After you checked out `Pyrus`:
      */
 
     // load PEAR2\Autoload first
-    require_once __DIR__ . '/../PEAR2_Autoload/src/PEAR2/Autoload.php';
+    require_once __DIR__ . '/../Autoload/src/PEAR2/Autoload.php';
 
     // Setup the local source dir
     PEAR2\Autoload::initialize(__DIR__ . '/src');
